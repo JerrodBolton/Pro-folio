@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Document with folded corner -->
+  <path d="M14 6h26l12 12v40H14z" fill="#fff4e6"/>
+  <path d="M40 6v12h12z" fill="#ffc08f"/>
+  <circle cx="26" cy="22" r="5" fill="#ff8b36"/>
+  <rect x="34" y="19" width="12" height="3" rx="1.5" fill="#2f9e74"/>
+  <rect x="34" y="25" width="8" height="3" rx="1.5" fill="#43c996"/>
+  <rect x="20" y="34" width="26" height="3" rx="1.5" fill="#43c996"/>
+  <rect x="20" y="41" width="26" height="3" rx="1.5" fill="#43c996"/>
+  <rect x="20" y="48" width="18" height="3" rx="1.5" fill="#43c996"/>
+</svg>

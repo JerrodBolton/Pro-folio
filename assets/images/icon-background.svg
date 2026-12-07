@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Person -->
+  <circle cx="32" cy="20" r="11" fill="#ff8b36"/>
+  <path d="M27 14c2-2 6-2.5 9-1" fill="none" stroke="#ffc08f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M12 56c0-12 9-20 20-20s20 8 20 20z" fill="#43c996"/>
+  <path d="M26 36l6 8 6-8" fill="#2f9e74"/>
+</svg>

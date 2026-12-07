@@ -324,7 +324,7 @@ a:hover { color: #ffa866; }
 }
 
 .hero-intro {
-  max-width: 560px;
+  max-width: 600px;
   text-shadow: 0 2px 12px rgba(0, 0, 0, 0.85);
 }
 .hero-intro .btn { text-shadow: none; }
@@ -361,6 +361,21 @@ a:hover { color: #ffa866; }
 
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
 
+/* Homepage introduction and award line */
+.hero-bio { margin: 28px 0 0; color: #dfe5e0; font-size: 1.05rem; line-height: 1.7; }
+.hero-bio p { margin: 0 0 12px; }
+.hero-bio p:last-child { margin-bottom: 0; }
+.hero-award {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 16px 0 24px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.hero-award-icon { width: 24px; height: 24px; flex: none; }
+.hero-award a { font-weight: 600; white-space: nowrap; }
+
 /* Narrow screens: code column would collide with text — hide it */
 @media (max-width: 1000px) {
   .hero-code { display: none; }
@@ -396,6 +411,8 @@ a:hover { color: #ffa866; }
   .hero h1 { font-size: 2.3rem; }
   .hero .subtitle { margin: 10px 0 6px; font-size: 1rem; line-height: 1.4; }
   .hero .description { margin-bottom: 22px; }
+  .hero-bio { margin: 24px 0 0; font-size: 1rem; }
+  .hero-award { margin: 12px 0 20px; }
   /* pull the words up into the faded bottom of the image */
   .hero-content { margin-top: -36px; padding-block: 0 36px; }
 }
@@ -423,7 +440,6 @@ a:hover { color: #ffa866; }
 .home-projects .inner { padding-left: calc(var(--code-col) + 24px - var(--gutter)); }
 @media (max-width: 1000px) { .home-projects .section-head { max-width: 880px; }
 .home-projects .inner { padding-left: 0; } }
-
 .card-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -551,6 +567,8 @@ a:hover { color: #ffa866; }
 }
 .panel + .panel { margin-top: 18px; }
 .panel h2 { margin-top: 0; font-family: var(--font-display); }
+.heading-with-icon { display: flex; align-items: center; gap: 10px; }
+.heading-icon { width: 1.4em; height: 1.4em; flex: none; }
 .muted { color: var(--text-muted); }
 
 .template-list { margin: 0; padding-left: 1.2em; }
@@ -566,6 +584,8 @@ a:hover { color: #ffa866; }
   font-size: 0.9rem;
 }
 .site-footer .container { max-width: 1400px; }
+.footer-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; }
+.footer-note { margin-left: auto; }
 
 /* Project card that is itself a link (e.g. Animai Kingdom → official site) */
 .project-card-link { color: inherit; text-decoration: none; }

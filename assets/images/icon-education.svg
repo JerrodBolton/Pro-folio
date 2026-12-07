@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Graduation cap -->
+  <path d="M18 30v12c0 5 6 9 14 9s14-4 14-9V30" fill="#2f9e74"/>
+  <path d="M32 12L4 25l28 13 28-13z" fill="#43c996"/>
+  <path d="M32 17l-16 7.5" fill="none" stroke="#a8f0d2" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Tassel -->
+  <path d="M32 25l20 4v14" fill="none" stroke="#ff8b36" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M48 42h8l-2 10h-4z" fill="#ff8b36"/>
+</svg>

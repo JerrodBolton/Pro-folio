@@ -113,6 +113,10 @@ Edit `assets/js/objectives-data.js`:
 | Nov 16, 2026 | Replaced WILDSIGHT with Greenspires on the Portfolio page |
 | Nov 16, 2026 | Added the Pixel Bang source repository (pixel-bag) to the Portfolio and Objectives pages |
 | Nov 12, 2026 | Phones: the "Where it all began" caption and the first code now appear after the hero |
+| Dec 6, 2026 | Added an Awards and recognition section to the About Me page (Brook Cayce Legacy Leadership Award, UAT Tech profile, awards listing and YouTube Short) |
+| Dec 6, 2026 | Added small icons to each About Me section heading (trophy for Awards and recognition) |
+| Dec 6, 2026 | Homepage hero: award line with UAT profile link, "Explore my projects" and "More about me" buttons, and a first-person introduction |
+| Dec 6, 2026 | Homepage footer: "Made with AI" on the right |
 
 ### Website features
 
@@ -127,7 +131,7 @@ Edit `assets/js/objectives-data.js`:
 
 ## 3. About Me and Contact pages
 
-**Status:** Built. The About page uses the resume-based bio, and the resume button opens the public PDF in a new tab. The portrait is still pending.
+**Status:** Built. The About page uses the resume-based bio, shows the Awards and recognition section, and the resume button opens the public PDF in a new tab. The portrait is still pending.
 
 ### Who does what
 
@@ -156,6 +160,18 @@ The opening bio comes from the resume summary, followed by background, education
 > My technical work includes Python, JavaScript, Java, React, and Firebase. I've taught software engineering at Persevere, supported IT procurement with Arizona ASET, and led Animai Kingdom, a team project to develop an AI desk companion.
 
 **Portrait:** Add it to the Background section when the photo is ready, with the alt text `Jerrod Bolton`. The spot is marked by a comment in `about.html`.
+
+### Awards and media coverage
+
+**Brook Cayce Legacy Leadership Award (Summer 2026).** The University of Advancing Technology named Jerrod Bolton its Summer 2026 recipient. UAT presents the award once per term in memory of Brook Cayce, a Network Security student remembered for her generosity and involvement on campus.
+
+In her UAT Tech profile, Katy Toerner highlights Jerrod's work as president of the AI Club, including his proposal to host a hackathon and give more students a way to get involved. She connects that work to his earlier experience teaching in prison facilities, which shaped how he thinks about access to learning.
+
+The article follows Jerrod's Production Studio team from early sketches to a working prototype and describes what he learned about compromise and making room for teammates' ideas. Toerner also describes how Jerrod checks in on peers and shows up across campus. Jerrod talks about his Memphis roots and his goal of using his degree to tutor others and help them find opportunities.
+
+- [Read Katy Toerner's full UAT Tech profile](https://www.uattech.com/leadership-isnt-a-title-its-showing-up-summer-2026-brook-cayce-legacy-leadership-award-winner-jerrod-bolton)
+- [See the official UAT awards listing](https://www.uat.edu/student-accolades)
+- [Watch the YouTube Short](https://www.youtube.com/shorts/mRo4Cdtobck)
 
 ### Resume
 

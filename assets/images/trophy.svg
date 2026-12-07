@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Handles -->
+  <path d="M18 14H8v6c0 7 5 12 12 13" fill="none" stroke="#ff8b36" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M46 14h10v6c0 7-5 12-12 13" fill="none" stroke="#ff8b36" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Cup -->
+  <path d="M16 8h32v14c0 10-7 18-16 18S16 32 16 22z" fill="#ff8b36"/>
+  <path d="M22 12v10c0 5 3 9 7 11" fill="none" stroke="#ffc08f" stroke-width="3" stroke-linecap="round"/>
+  <!-- Stem and base -->
+  <rect x="28" y="39" width="8" height="10" fill="#e0701f"/>
+  <rect x="20" y="48" width="24" height="5" rx="1.5" fill="#43c996"/>
+  <rect x="16" y="53" width="32" height="6" rx="2" fill="#2f9e74"/>
+  <!-- Star -->
+  <path d="M32 14l2.4 4.9 5.4.8-3.9 3.8.9 5.4L32 26.4l-4.8 2.5.9-5.4-3.9-3.8 5.4-.8z" fill="#fff4e6"/>
+</svg>
