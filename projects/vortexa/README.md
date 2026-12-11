@@ -1,44 +1,50 @@
 # VORTEXA
 
-Desktop local-LLM assistant with a chat interface, model switching and session conversation history.
+Desktop local-LLM assistant with role-play characters, group chat, voice in and out, web search and a personal assistant that remembers what you approve.
 
 **Objectives:** AI 2, AI 6  
-**Status:** Public implementation source; runtime/evaluation pending  
-**Tools:** Python, CustomTkinter, llama-cpp-python, Pillow; GGUF models
+**Status:** Public source on GitHub (JerrodBolton/Vortexa); language evaluation pending  
+**Tools:** Python 3.14, CustomTkinter, llama-cpp-python, Pillow, faster-whisper, sounddevice, ddgs; GGUF models
 
 ## Review links
 
-- [GitHub repository](https://github.com/JerrodBolton/Python-II-class)
-- [Inspected snapshot](https://github.com/JerrodBolton/Python-II-class/tree/11bb8112f01da9d7c5331e08954aa438f09e5ba1)
-- [Commit history](https://github.com/JerrodBolton/Python-II-class/commits/main/)
-- [Source code: Vortexa IIII/main.py](https://github.com/JerrodBolton/Python-II-class/blob/11bb8112f01da9d7c5331e08954aa438f09e5ba1/Vortexa%20IIII/main.py)
-- [Source code: Vortexa IIII/llm.py](https://github.com/JerrodBolton/Python-II-class/blob/11bb8112f01da9d7c5331e08954aa438f09e5ba1/Vortexa%20IIII/llm.py)
-- [Dependencies: Vortexa IIII/requirements.txt](https://github.com/JerrodBolton/Python-II-class/blob/11bb8112f01da9d7c5331e08954aa438f09e5ba1/Vortexa%20IIII/requirements.txt)
-- [Source code: Vortexa IIII/hub.py](https://github.com/JerrodBolton/Python-II-class/blob/11bb8112f01da9d7c5331e08954aa438f09e5ba1/Vortexa%20IIII/hub.py)
+- [GitHub repository](https://github.com/JerrodBolton/Vortexa)
+- [Inspected snapshot](https://github.com/JerrodBolton/Vortexa/tree/ea429bce596a521e3efbf08be0eea50c6726bdd7)
+- [Commit history](https://github.com/JerrodBolton/Vortexa/commits/main/)
+- [Source code: main.py](https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/main.py)
+- [Source code: llm.py](https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/llm.py)
+- [Source code: voice.py](https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/voice.py)
+- [Source code: websearch.py](https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/websearch.py)
+- [Source code: personal.py](https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/personal.py)
+- [Source code: hub.py](https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/hub.py)
+- [Dependencies: requirements.txt](https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/requirements.txt)
+- [Development plan and model download steps: readme.md](https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/readme.md)
+- [Earlier version (November 2026): Python-II-class/Vortexa IIII](https://github.com/JerrodBolton/Python-II-class/tree/11bb8112f01da9d7c5331e08954aa438f09e5ba1/Vortexa%20IIII)
 
-## Present in the reviewed source
+## Present in the reviewed source (December 2026)
 
-- Vortexa IIII contains a modular GUI, worker threads/queues, model loading and streamed responses.
-- llm.py configures Dolphin3.0-Llama3.1-8B_Q5_K_M.gguf as preferred model, with fallback to available GGUF files.
-- A system persona, recent message history and token-budget trimming are implemented.
+- Streamed replies on a background thread, with token count, speed and timing; full conversation history trimmed to a 4,096-token context.
+- Model switching between local GGUF files, plus searching and downloading models from Hugging Face inside the app.
+- Six characters with their own personas and pictures, picked on a Characters page.
+- Group chat: a lead character answers in full and the others each add one short comment.
+- Voice output with the macOS `say` command (one voice per character) and offline voice input with faster-whisper.
+- `/search` web search with DuckDuckGo (ddgs), with the results handed to the model.
+- Xode, a personal-assistant character that reads the user's profile, goals and saved memories. Memories are saved only after the user clicks Save, and a Memory page edits them.
 
 ## Next work
 
+- [ ] Add screenshots of the December features (characters, group chat, voice, web search, Xode and the Memory page).
 - [ ] Save before/after NLP behavior tests and document personal contribution.
-- [ ] Confirm actual installed model, hardware and dependency setup.
+- [ ] Remaining milestones: save conversations to disk, presets and settings, prompts library, documents and RAG.
 - [ ] Demonstrate LLM integration for AI 6; does not itself supply genetic algorithms.
 
 ## Evidence boundary
 
-Model weights are not established as included. Configuration is evidence of integration code, not proof of installed weights or measured performance. Multiple folders are iterations of one project.
+Model weights are not in the repository; the readme gives download steps for the three models used. Configuration and source are evidence of integration code, not of measured performance. The Python-II-class folders are earlier iterations of the same project.
 
 ## Running it
 
-In the Python-II-class repository, enter `Vortexa IIII`, create an environment, install its `requirements.txt`, add a compatible GGUF model under `models`, and run `python main.py`.
-
-**Still required:** Hardware-specific llama-cpp setup, model license/weights and actual run verification.
-
-_These steps were inferred from the files; they have not been run as a test._
+Clone https://github.com/JerrodBolton/Vortexa, create a `.venv` with Python 3.12 or newer from python.org, run `pip install -r requirements.txt`, download at least one model into `models/` using the steps in its readme, then run `python main.py`. The mic button also needs microphone permission for the terminal in System Settings > Privacy & Security > Microphone.
 
 ## Project folder
 
@@ -46,7 +52,7 @@ _These steps were inferred from the files; they have not been run as a test._
 - `images/VORTEXA_logo.png` — full-size logo
 - `images/vortexa-logo-web.jpg` — smaller logo used on the website
 - `images/` — screenshots, logos, diagrams and other pictures
-- `code/` — working code. The current code is on GitHub at https://github.com/JerrodBolton/Python-II-class; clone it or copy files here to work on it
+- `code/` — working code. The current code is on GitHub at https://github.com/JerrodBolton/Vortexa; clone it or copy files here to work on it
 - `docs/` — notes, test results, write-ups and other evidence
 
 ---

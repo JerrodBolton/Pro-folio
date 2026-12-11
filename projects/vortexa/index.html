@@ -46,18 +46,27 @@
         <div class="project-page-head">
         <p><span class="dev-tag">In development</span></p>
         <img class="project-page-logo logo-square" src="images/vortexa-logo-web.jpg" alt="VORTEXA logo" width="600" height="600" />
-        <p class="page-intro">Desktop local-LLM assistant with a chat interface, model switching and session conversation history.</p>
+        <p class="page-intro">Desktop local-LLM assistant with role-play characters, group chat, voice in and out, web search and a personal assistant that remembers what you approve.</p>
         </div>
         <section class="panel">
           <h2>1. Purpose</h2>
           <p class="muted">What it does and which problem it solves.</p>
-          <p>Desktop local-LLM assistant with a chat interface, model switching and session conversation history.</p>
+          <p>VORTEXA runs large language models on my own computer, with no account, API key or internet connection needed to chat. It wraps local GGUF models in a desktop app where you can talk to different characters, bring several of them into one conversation, speak instead of typing, hear the answers read out loud, and ask a personal assistant, Xode, that keeps notes about your goals.</p>
         </section>
         <section class="panel">
           <h2>2. Status</h2>
           <p class="muted">Working features and planned features, clearly separated.</p>
-          <p><strong>In the source code now:</strong> a modular GUI, worker threads and queues, model loading and streamed responses. It prefers the Dolphin3.0-Llama3.1-8B GGUF model and falls back to other GGUF files it finds. It also has a system persona, recent message history and token-budget trimming.</p>
-          <p><strong>Still to do:</strong> confirm the installed model, hardware and dependencies, run it end to end, and save before/after tests of its language behavior.</p>
+          <p><strong>Working now (December 2026):</strong></p>
+          <ul>
+            <li><strong>Chat:</strong> answers stream in word by word on a background thread, with token count, speed and response time under each reply. The whole conversation is sent to the model and the oldest turns are trimmed to fit its 4,096-token context.</li>
+            <li><strong>Models:</strong> switch between local GGUF models from the header, or search Hugging Face and download a new one inside the app, with a progress bar and Cancel.</li>
+            <li><strong>Characters:</strong> six characters, each with its own persona and picture, chosen on the Characters page.</li>
+            <li><strong>Group chat:</strong> bring several characters into one conversation. The lead answers in full and each of the others adds one short comment.</li>
+            <li><strong>Voice:</strong> the speaker button reads answers out loud with a different voice for each character; the mic button turns what you say into text offline with faster-whisper.</li>
+            <li><strong>Web search:</strong> start a message with <code>/search</code> and the app looks it up on DuckDuckGo before the character answers.</li>
+            <li><strong>Xode and memory:</strong> Xode, the personal-assistant character, reads your profile, goals and saved memories. When Xode suggests remembering something, the app asks first; only <em>Save</em> writes it. A Memory page lets you view, add, edit and delete memories.</li>
+          </ul>
+          <p><strong>Still to do:</strong> save conversations to disk, presets and settings, a prompts library, documents and RAG, and before/after tests of its language behavior.</p>
         </section>
         <section class="panel">
           <h2>3. My contribution</h2>
@@ -72,12 +81,18 @@
         <section class="panel">
           <h2>5. Tools</h2>
           <p class="muted">Verified languages, libraries, hardware, and services.</p>
-          <p>Python, CustomTkinter, llama-cpp-python, Pillow; GGUF models</p>
+          <p>Python 3.14, CustomTkinter, llama-cpp-python, Pillow; GGUF models (Dolphin 3.0 Llama 3.1 8B, Gemma 4 12B, Llama 3.2 3B) from Hugging Face; faster-whisper and sounddevice for speech input; the macOS <code>say</code> command for speech output; ddgs (DuckDuckGo) for web search</p>
         </section>
         <section class="panel">
           <h2>6. Decisions</h2>
           <p class="muted">Why I chose this approach.</p>
-          <p><span class="dev-tag">Evidence to be added</span></p>
+          <ul>
+            <li><strong>Local models only:</strong> everything runs on the computer, so conversations and personal notes never leave it. The terminal log shows prompt sizes, never prompt text.</li>
+            <li><strong>Memory needs a click:</strong> the assistant can only suggest a memory; the person decides whether it is saved.</li>
+            <li><strong>Clicks on macOS:</strong> buttons stopped responding on newer macOS because older Python ships Tcl/Tk 8.6.12. I moved to Python 3.14 (Tcl/Tk 8.6.17) and made every clickable card fire on mouse release after checking where the pointer is.</li>
+            <li><strong>Small modules:</strong> the window code never talks to the model, voice or web directly; <code>llm.py</code>, <code>voice.py</code>, <code>websearch.py</code> and <code>hub.py</code> each own one job.</li>
+            <li><strong>Beginner-friendly code:</strong> the code is commented line by line so it can be used for learning.</li>
+          </ul>
         </section>
         <section class="panel">
           <h2>7. Evidence</h2>
@@ -96,12 +111,18 @@
               <figcaption>Model switching between local GGUF files</figcaption>
             </figure>
           </div>
+          <p><span class="dev-tag">Screenshots of the December features to be added</span></p>
           <ul>
-            <li><a href="https://github.com/JerrodBolton/Python-II-class" target="_blank" rel="noopener noreferrer">GitHub repository</a></li>
-            <li><a href="https://github.com/JerrodBolton/Python-II-class/blob/11bb8112f01da9d7c5331e08954aa438f09e5ba1/Vortexa%20IIII/main.py" target="_blank" rel="noopener noreferrer">Source code: Vortexa IIII/main.py</a></li>
-            <li><a href="https://github.com/JerrodBolton/Python-II-class/blob/11bb8112f01da9d7c5331e08954aa438f09e5ba1/Vortexa%20IIII/llm.py" target="_blank" rel="noopener noreferrer">Source code: Vortexa IIII/llm.py</a></li>
-            <li><a href="https://github.com/JerrodBolton/Python-II-class/blob/11bb8112f01da9d7c5331e08954aa438f09e5ba1/Vortexa%20IIII/hub.py" target="_blank" rel="noopener noreferrer">Source code: Vortexa IIII/hub.py</a></li>
-            <li><a href="https://github.com/JerrodBolton/Python-II-class/blob/11bb8112f01da9d7c5331e08954aa438f09e5ba1/Vortexa%20IIII/requirements.txt" target="_blank" rel="noopener noreferrer">Dependencies: Vortexa IIII/requirements.txt</a></li>
+            <li><a href="https://github.com/JerrodBolton/Vortexa" target="_blank" rel="noopener noreferrer">GitHub repository: JerrodBolton/Vortexa</a></li>
+            <li><a href="https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/main.py" target="_blank" rel="noopener noreferrer">Source code: main.py</a></li>
+            <li><a href="https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/llm.py" target="_blank" rel="noopener noreferrer">Source code: llm.py</a></li>
+            <li><a href="https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/voice.py" target="_blank" rel="noopener noreferrer">Source code: voice.py</a></li>
+            <li><a href="https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/websearch.py" target="_blank" rel="noopener noreferrer">Source code: websearch.py</a></li>
+            <li><a href="https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/personal.py" target="_blank" rel="noopener noreferrer">Source code: personal.py</a></li>
+            <li><a href="https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/hub.py" target="_blank" rel="noopener noreferrer">Source code: hub.py</a></li>
+            <li><a href="https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/requirements.txt" target="_blank" rel="noopener noreferrer">Dependencies: requirements.txt</a></li>
+            <li><a href="https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/readme.md" target="_blank" rel="noopener noreferrer">Development plan and model download steps: readme.md</a></li>
+            <li><a href="https://github.com/JerrodBolton/Python-II-class/tree/11bb8112f01da9d7c5331e08954aa438f09e5ba1/Vortexa%20IIII" target="_blank" rel="noopener noreferrer">Earlier version (November 2026) in Python-II-class</a></li>
           </ul>
         </section>
         <section class="panel">
@@ -112,8 +133,8 @@
         <section class="panel">
           <h2>9. Objectives supported</h2>
           <p class="muted">Objective numbers (e.g. AI Objective 1) and how this project connects to each.</p>
-          <p><strong>AI Objective 2</strong> (suggested): the code generates local chat replies and keeps conversation history. Still needs measured evidence that the language handling improved.</p>
-          <p><strong>AI Objective 6</strong> (suggested): the code integrates an LLM. Still needs my contribution and a recorded run.</p>
+          <p><strong>AI Objective 2</strong> (suggested): local chat replies with conversation history, speech-to-text with faster-whisper, text-to-speech, and web results added to the prompt. Still needs measured before/after evidence that the language handling improved.</p>
+          <p><strong>AI Objective 6</strong> (suggested): integrates several local LLMs with streaming, model switching, multi-character group chat and approved long-term memory. Still needs my contribution written up and a recorded run.</p>
         </section>
       </div>
     </main>

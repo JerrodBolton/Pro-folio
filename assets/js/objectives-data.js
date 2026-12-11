@@ -161,35 +161,50 @@ const PROJECTS = {
       { src: "projects/vortexa/images/vortexa-chat-history.jpg", alt: "VORTEXA multi-turn conversation with saved conversations in the sidebar", caption: "Multi-turn chat and conversation list" },
       { src: "projects/vortexa/images/vortexa-model-switch.jpg", alt: "VORTEXA model menu listing two local GGUF models", caption: "Switching between local models" },
     ],
-    "summary": "Desktop local-LLM assistant with a chat interface, model switching and session conversation history. Status: Public implementation source; runtime/evaluation pending.",
+    "summary": "Desktop local-LLM assistant with role-play characters, group chat, voice in and out, web search and a personal assistant that remembers what you approve. Status: public source on GitHub; language evaluation pending.",
     "page": "projects/vortexa/index.html",
     "contribution": "",
-    "tools": "Python, CustomTkinter, llama-cpp-python, Pillow; GGUF models",
+    "tools": "Python, CustomTkinter, llama-cpp-python, Pillow, faster-whisper, ddgs; GGUF models",
     "evidence": [
       {
         "type": "GitHub",
         "label": "Repository",
-        "href": "https://github.com/JerrodBolton/Python-II-class"
+        "href": "https://github.com/JerrodBolton/Vortexa"
       },
       {
         "type": "Source code",
-        "label": "Vortexa IIII/main.py",
-        "href": "https://github.com/JerrodBolton/Python-II-class/blob/11bb8112f01da9d7c5331e08954aa438f09e5ba1/Vortexa%20IIII/main.py"
+        "label": "main.py",
+        "href": "https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/main.py"
       },
       {
         "type": "Source code",
-        "label": "Vortexa IIII/llm.py",
-        "href": "https://github.com/JerrodBolton/Python-II-class/blob/11bb8112f01da9d7c5331e08954aa438f09e5ba1/Vortexa%20IIII/llm.py"
+        "label": "llm.py",
+        "href": "https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/llm.py"
+      },
+      {
+        "type": "Source code",
+        "label": "voice.py",
+        "href": "https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/voice.py"
+      },
+      {
+        "type": "Source code",
+        "label": "websearch.py",
+        "href": "https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/websearch.py"
+      },
+      {
+        "type": "Source code",
+        "label": "personal.py",
+        "href": "https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/personal.py"
+      },
+      {
+        "type": "Source code",
+        "label": "hub.py",
+        "href": "https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/hub.py"
       },
       {
         "type": "Dependencies",
-        "label": "Vortexa IIII/requirements.txt",
-        "href": "https://github.com/JerrodBolton/Python-II-class/blob/11bb8112f01da9d7c5331e08954aa438f09e5ba1/Vortexa%20IIII/requirements.txt"
-      },
-      {
-        "type": "Source code",
-        "label": "Vortexa IIII/hub.py",
-        "href": "https://github.com/JerrodBolton/Python-II-class/blob/11bb8112f01da9d7c5331e08954aa438f09e5ba1/Vortexa%20IIII/hub.py"
+        "label": "requirements.txt",
+        "href": "https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/requirements.txt"
       }
     ],
     "results": "",

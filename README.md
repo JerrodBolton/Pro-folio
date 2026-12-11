@@ -58,7 +58,7 @@ Each project has its own folder in `projects/`. Its README describes what the pr
 | [Animai Kingdom](projects/animai-kingdom/README.md) | AI 1, AI 2, ACS 1 | Prototype — in development |
 | [Pixel Bang](projects/pixel-bang/README.md) | AI 1, AI 4 | Public implementation source; prompt/output documentation pending |
 | [Greenspires](projects/greenspires/README.md) | AI 1, ACS 4 | Public prototype source; AI feature planned |
-| [VORTEXA](projects/vortexa/README.md) | AI 2, AI 6 | Public implementation source; runtime/evaluation pending |
+| [VORTEXA](projects/vortexa/README.md) | AI 2, AI 6 | Public source on GitHub (JerrodBolton/Vortexa); language evaluation pending |
 | [Python II Speech-to-Text](projects/python-speech-to-text/README.md) | AI 2 | Public speech prototype source; runtime/evaluation pending |
 | [Jonnybot](projects/jonnybot/README.md) | AI 3, AI 6 | Public Q-learning source; evaluation and GA extension pending |
 | [NEURIX](projects/neurix/README.md) | AI 3, AI 5 | Planned; not built |
@@ -116,6 +116,7 @@ Edit `assets/js/objectives-data.js`:
 | Dec 6, 2026 | Added an Awards and recognition section to the About Me page (Brook Cayce Legacy Leadership Award, UAT Tech profile, awards listing and YouTube Short) |
 | Dec 6, 2026 | Added small icons to each About Me section heading (trophy for Awards and recognition) |
 | Dec 6, 2026 | Homepage hero: award line with UAT profile link, "Explore my projects" and "More about me" buttons, and a first-person introduction |
+| Dec 11, 2026 | Updated VORTEXA for its December features (characters, group chat, voice, web search, Xode memory) and linked its new JerrodBolton/Vortexa repository |
 | Dec 6, 2026 | Homepage footer: "Made with AI" on the right |
 
 ### Website features
@@ -258,7 +259,7 @@ The objective descriptions below are working summaries. Use the official degree-
 |---|---|---|
 | Pixel Bang | Public text-to-image source (SDXL-Turbo via Hugging Face diffusers) | Record the prompts behind the saved outputs, add a repository README with setup steps, and explain how the diffusion pipeline works. |
 | Animai Kingdom | Prototype — in development; public prototype source | Document your contribution, run the conversation/speech prototype and record example sessions. Do not claim Raspberry Pi deployment, hardware functionality or testing until shown. |
-| VORTEXA | Public desktop source in Python-II-class/Vortexa IIII | Model preference and integration code found. Confirm the actual installed model/runtime, improve a language-processing behavior, and compare results on the same test inputs. |
+| VORTEXA | Public desktop source in JerrodBolton/Vortexa (earlier versions in Python-II-class) | Local LLM chat, model download, characters, group chat, voice in/out, web search and approved memory found. Confirm the actual installed model/runtime, improve a language-processing behavior, and compare results on the same test inputs. |
 | Python II Speech-to-Text | Public week-three speech prototype; runtime/accuracy not tested | Evaluate transcription against a reference transcript and measure before/after improvement. Response generation is simulated in this version. |
 | Jonnybot | Public Q-learning source in AI_Class/app.py | Demonstrate learning across repeated runs. Public epsilon is 0.2. Genetic-algorithm functionality is still missing. |
 | NEURIX | New project, planned | Build, train and evaluate a neural intent classifier. |
@@ -403,7 +404,7 @@ The links below point to the inspected commit so the professor can review the sa
 | Pixel Bang | AI 1, AI 4 | [Repository](https://github.com/JerrodBolton/pixel-bag) | Public implementation source; prompt/output documentation pending |
 | Animai Kingdom | AI 1, AI 2, ACS 1 | [Website](http://animaikingdom.com) · [Repository](https://github.com/JerrodBolton/Animai) | Prototype — in development |
 | Greenspires | AI 1, ACS 4 | [Repository](https://github.com/JerrodBolton/Greenspires) | Public prototype source; AI feature planned |
-| VORTEXA | AI 2, AI 6 | [Repository](https://github.com/JerrodBolton/Python-II-class) | Public implementation source; runtime/evaluation pending |
+| VORTEXA | AI 2, AI 6 | [Repository](https://github.com/JerrodBolton/Vortexa) | Public source on GitHub (JerrodBolton/Vortexa); language evaluation pending |
 | Python II Speech-to-Text | AI 2 | [Repository](https://github.com/JerrodBolton/Python-II-class) | Public speech prototype source; runtime/evaluation pending |
 | Jonnybot | AI 3, AI 6 | [Repository](https://github.com/JerrodBolton/AI_Class) | Public Q-learning source; evaluation and GA extension pending |
 | NEURIX | AI 3, AI 5 | No implementation link located | Planned; not built |
@@ -522,34 +523,44 @@ The links below point to the inspected commit so the professor can review the sa
 ##### VORTEXA
 
 **Objectives:** AI 2, AI 6  
-**Status:** Public implementation source; runtime/evaluation pending  
-**Tools:** Python, CustomTkinter, llama-cpp-python, Pillow; GGUF models
+**Status:** Public source on GitHub (JerrodBolton/Vortexa); language evaluation pending  
+**Tools:** Python 3.14, CustomTkinter, llama-cpp-python, Pillow, faster-whisper, sounddevice, ddgs; GGUF models
 
-**Website description:** Desktop local-LLM assistant with a chat interface, model switching and session conversation history.
+**Website description:** Desktop local-LLM assistant with role-play characters, group chat, voice in and out, web search and a personal assistant that remembers what you approve.
 
 **Review links:**
 
-- [GitHub repository](https://github.com/JerrodBolton/Python-II-class)
-- [Inspected snapshot](https://github.com/JerrodBolton/Python-II-class/tree/11bb8112f01da9d7c5331e08954aa438f09e5ba1)
-- [Commit history](https://github.com/JerrodBolton/Python-II-class/commits/main/)
-- [Source code: Vortexa IIII/main.py](https://github.com/JerrodBolton/Python-II-class/blob/11bb8112f01da9d7c5331e08954aa438f09e5ba1/Vortexa%20IIII/main.py)
-- [Source code: Vortexa IIII/llm.py](https://github.com/JerrodBolton/Python-II-class/blob/11bb8112f01da9d7c5331e08954aa438f09e5ba1/Vortexa%20IIII/llm.py)
-- [Dependencies: Vortexa IIII/requirements.txt](https://github.com/JerrodBolton/Python-II-class/blob/11bb8112f01da9d7c5331e08954aa438f09e5ba1/Vortexa%20IIII/requirements.txt)
-- [Source code: Vortexa IIII/hub.py](https://github.com/JerrodBolton/Python-II-class/blob/11bb8112f01da9d7c5331e08954aa438f09e5ba1/Vortexa%20IIII/hub.py)
+- [GitHub repository](https://github.com/JerrodBolton/Vortexa)
+- [Inspected snapshot](https://github.com/JerrodBolton/Vortexa/tree/ea429bce596a521e3efbf08be0eea50c6726bdd7)
+- [Commit history](https://github.com/JerrodBolton/Vortexa/commits/main/)
+- [Source code: main.py](https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/main.py)
+- [Source code: llm.py](https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/llm.py)
+- [Source code: voice.py](https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/voice.py)
+- [Source code: websearch.py](https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/websearch.py)
+- [Source code: personal.py](https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/personal.py)
+- [Source code: hub.py](https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/hub.py)
+- [Dependencies: requirements.txt](https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/requirements.txt)
+- [Development plan and model download steps: readme.md](https://github.com/JerrodBolton/Vortexa/blob/ea429bce596a521e3efbf08be0eea50c6726bdd7/readme.md)
+- [Earlier version (November 2026): Python-II-class/Vortexa IIII](https://github.com/JerrodBolton/Python-II-class/tree/11bb8112f01da9d7c5331e08954aa438f09e5ba1/Vortexa%20IIII)
 
-**Present in the reviewed source:**
+**Present in the reviewed source (December 2026):**
 
-- Vortexa IIII contains a modular GUI, worker threads/queues, model loading and streamed responses.
-- llm.py configures Dolphin3.0-Llama3.1-8B_Q5_K_M.gguf as preferred model, with fallback to available GGUF files.
-- A system persona, recent message history and token-budget trimming are implemented.
+- Streamed replies on a background thread, with token count, speed and timing; full conversation history trimmed to a 4,096-token context.
+- Model switching between local GGUF files, plus searching and downloading models from Hugging Face inside the app.
+- Six characters with their own personas and pictures, picked on a Characters page.
+- Group chat: a lead character answers in full and the others each add one short comment.
+- Voice output with the macOS `say` command (one voice per character) and offline voice input with faster-whisper.
+- `/search` web search with DuckDuckGo (ddgs), with the results handed to the model.
+- Xode, a personal-assistant character that reads the user's profile, goals and saved memories. Memories are saved only after the user clicks Save, and a Memory page edits them.
 
 **Next work:**
 
+- [ ] Add screenshots of the December features (characters, group chat, voice, web search, Xode and the Memory page).
 - [ ] Save before/after NLP behavior tests and document personal contribution.
-- [ ] Confirm actual installed model, hardware and dependency setup.
+- [ ] Remaining milestones: save conversations to disk, presets and settings, prompts library, documents and RAG.
 - [ ] Demonstrate LLM integration for AI 6; does not itself supply genetic algorithms.
 
-**Evidence boundary:** Model weights are not established as included. Configuration is evidence of integration code, not proof of installed weights or measured performance. Multiple folders are iterations of one project.
+**Evidence boundary:** Model weights are not in the repository; the readme gives download steps for the three models used. Configuration and source are evidence of integration code, not of measured performance. The Python-II-class folders are earlier iterations of the same project.
 
 ##### Python II Speech-to-Text
 
