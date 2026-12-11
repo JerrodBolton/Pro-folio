@@ -555,7 +555,8 @@ The links below point to the inspected commit so the professor can review the sa
 
 **Next work:**
 
-- [ ] Add screenshots of the December features (characters, group chat, voice, web search, Xode and the Memory page).
+- [x] Add screenshots of Xode, group chat and `/search` (Dec 11, 2026).
+- [ ] Add screenshots of the Characters page, the Memory page and voice in use.
 - [ ] Save before/after NLP behavior tests and document personal contribution.
 - [ ] Remaining milestones: save conversations to disk, presets and settings, prompts library, documents and RAG.
 - [ ] Demonstrate LLM integration for AI 6; does not itself supply genetic algorithms.

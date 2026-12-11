@@ -33,7 +33,8 @@ Desktop local-LLM assistant with role-play characters, group chat, voice in and 
 
 ## Next work
 
-- [ ] Add screenshots of the December features (characters, group chat, voice, web search, Xode and the Memory page).
+- [x] Add screenshots of Xode, group chat and `/search` (Dec 11, 2026).
+- [ ] Add screenshots of the Characters page, the Memory page and voice in use.
 - [ ] Save before/after NLP behavior tests and document personal contribution.
 - [ ] Remaining milestones: save conversations to disk, presets and settings, prompts library, documents and RAG.
 - [ ] Demonstrate LLM integration for AI 6; does not itself supply genetic algorithms.
@@ -51,6 +52,7 @@ Clone https://github.com/JerrodBolton/Vortexa, create a `.venv` with Python 3.12
 - `index.html` — the VORTEXA page on the website
 - `images/VORTEXA_logo.png` — full-size logo
 - `images/vortexa-logo-web.jpg` — smaller logo used on the website
+- `images/vortexa-xode-streaming.jpg`, `vortexa-group-chat.jpg`, `vortexa-web-search.jpg` — December screenshots (1600 px web copies; the full-size originals are the `Screenshot 2026-12-11 …` files, kept out of git)
 - `images/` — screenshots, logos, diagrams and other pictures
 - `code/` — working code. The current code is on GitHub at https://github.com/JerrodBolton/Vortexa; clone it or copy files here to work on it
 - `docs/` — notes, test results, write-ups and other evidence

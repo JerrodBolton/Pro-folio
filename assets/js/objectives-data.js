@@ -157,6 +157,9 @@ const PROJECTS = {
     "title": "VORTEXA",
     // Images shown in the swipeable gallery
     images: [
+      { src: "projects/vortexa/images/vortexa-xode-streaming.jpg", alt: "VORTEXA streaming an answer from Xode, the lead in a group chat with Hiromi Higuruma and Red Toothed Panther, at 11.4 tokens per second on the local Dolphin 3.0 Llama 3.1 8B model", caption: "Xode leading a group chat, answer streaming in" },
+      { src: "projects/vortexa/images/vortexa-group-chat.jpg", alt: "Group chat in VORTEXA: after Xode's full answer, Hiromi Higuruma and Red Toothed Panther each add one short comment in their own color", caption: "Group chat: the others each add one short comment" },
+      { src: "projects/vortexa/images/vortexa-web-search.jpg", alt: "VORTEXA answer built from /search web results, with Hiromi Higuruma and Red Toothed Panther reacting to the search results", caption: "/search: an answer from web results" },
       { src: "projects/vortexa/images/vortexa-chat-help.jpg", alt: "VORTEXA answering a message in character, with token count and response time", caption: "Streamed reply with token count and timing" },
       { src: "projects/vortexa/images/vortexa-chat-history.jpg", alt: "VORTEXA multi-turn conversation with saved conversations in the sidebar", caption: "Multi-turn chat and conversation list" },
       { src: "projects/vortexa/images/vortexa-model-switch.jpg", alt: "VORTEXA model menu listing two local GGUF models", caption: "Switching between local models" },
