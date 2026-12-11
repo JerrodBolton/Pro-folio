@@ -56,6 +56,7 @@ Clone https://github.com/JerrodBolton/Vortexa, create a `.venv` with Python 3.12
 - `images/` — screenshots, logos, diagrams and other pictures
 - `code/` — working code. The current code is on GitHub at https://github.com/JerrodBolton/Vortexa; clone it or copy files here to work on it
 - `docs/` — notes, test results, write-ups and other evidence
+- `docs/development-plan.md` — copy of the app's readme from the Vortexa repo: decisions, features, milestones and model download steps (Dec 11, 2026)
 
 ---
 
